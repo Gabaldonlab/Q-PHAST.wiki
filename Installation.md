@@ -1,5 +1,3 @@
-## Installation
-
 To run this software you'll need to execute (from a terminal) the main wrapper script (`main.py` from this repository), which uses a docker image (called `mikischikora/q-phast`) with all software dependencies. You can think of this docker image as a virtual machine with the software's environment, which enables reproducible running in any OS. To get all these things you need to:
 
 - Download the content of this repository [here](https://github.com/Gabaldonlab/Q-PHAST/archive/refs/heads/main.zip). This will download a `.zip` file, which you should uncompress, generating the `Q-PHAST` folder that contains the `main.py` wrapper script and its dependencies (in the `scripts` folder). 
