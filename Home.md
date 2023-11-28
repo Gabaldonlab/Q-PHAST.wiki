@@ -1,1 +1,1 @@
-Welcome to the Q-PHAST wiki!
+Welcome to the Q-PHAST wiki! You may start by [installing the pipeline](https://github.com/Gabaldonlab/Q-PHAST/wiki/Installation).
